@@ -188,9 +188,11 @@
     font-size: 1.125rem;
   }
 }
-#sec-cc89 .karakoy-card {
-  background-color: #56483e;
-  background-image: url("https://placehold.co/800x800/56483e/ffffff/png?text=Foto%C4%9Fraf+yak%C4%B1nda");
-  background-position: center;
-  background-size: cover;
+#sec-cc89 .karakoy-card::before {
+  content: "Fotoğraf yakında";
+  display: grid;
+  place-items: center;
+  background: #56483e;
+  color: #fff;
+  font: 600 1.125rem Montserrat, sans-serif;
 }
